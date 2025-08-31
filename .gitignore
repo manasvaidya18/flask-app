@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Flask instance folder
+instance/
+
+# Heroku local files
+heroku/
+
+# Virtual environment
+env/
+venv/
